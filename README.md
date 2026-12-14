@@ -2,15 +2,16 @@
 
 **简体中文** · [English](README_EN.md)　｜　[选版式](#15-套科研版式) · [安装](#安装到-codex) · [复制提示词](#可直接使用的提示词) · [运行示例](#用一页实验数据跑通流程) · [常见问题](#常见问题)
 
-[![六页科研 PPT 总览。三组案例分别呈现旅游业效率分析、乡村旅游调研和物流运力优化](docs/images/six-slide-overview.jpg)](docs/images/six-slide-overview.jpg?raw=true)
-
-[放大查看六页总览](docs/images/six-slide-overview.jpg?raw=true)　·　[下载完整项目 ZIP](https://github.com/XiangLi/Academic-PPT-Designer/archive/refs/heads/main.zip)　·　[查看 15 套版式大图](academic-ppt-designer/assets/previews/overview.jpg?raw=true)
-
 ## 一篇论文，怎样讲成一页？
 
 **Academic PPT Designer** 是一个面向科研汇报的 Codex Skill。给它论文、实验图表、调研记录或已有幻灯片，再告诉它听众和页数。它会先找出这一页最值得讲的结论，再决定哪些证据应当并排比较、哪些步骤需要按顺序展开、哪些细节适合留到演讲者备注。
 
 比如，同样是旅游业效率研究，第一张幻灯片要回答“有多少地区达到效率前沿”，第二张要解释“两个地区为什么落后”。第一页用趋势和数量支撑总体判断，第二页换成逐项对照。**换页的理由是问题变了。** 两页仍然可以沿用同一套颜色、术语和统计口径。
+
+[![六页科研 PPT 总览。三组案例分别呈现旅游业效率分析、乡村旅游调研和物流运力优化](docs/images/six-slide-overview.jpg)](docs/images/six-slide-overview.jpg?raw=true)
+
+[放大查看六页总览](docs/images/six-slide-overview.jpg?raw=true)　·　[下载完整项目 ZIP](https://github.com/XiangLi/Academic-PPT-Designer/archive/refs/heads/main.zip)　·　[查看 15 套版式大图](academic-ppt-designer/assets/previews/overview.jpg?raw=true)
+
 
 ### 拆解上面的六页示例
 
