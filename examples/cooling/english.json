@@ -1,0 +1,222 @@
+{
+  "slides": [
+    {
+      "layout": "03",
+      "text": {
+        "3": {
+          "text": "At 6 L/min, the pump meets the 70 °C limit with the least power",
+          "font_pt": 21
+        },
+        "6": {
+          "text": "Higher flow lowers peak temperature",
+          "font_pt": 12.5
+        },
+        "11": {
+          "text": "Flow (L/min) and peak temperature (°C)",
+          "font_pt": 11
+        },
+        "12": {
+          "text": "68 °C at 6 L/min",
+          "font_pt": 15,
+          "color": "AE4512"
+        },
+        "13": {
+          "text": "Higher flow requires more power",
+          "font_pt": 13
+        },
+        "18": {
+          "text": "Flow (L/min) and pump power (W)",
+          "font_pt": 11
+        },
+        "19": {
+          "text": "32 W at 6 L/min",
+          "font_pt": 15,
+          "color": "AE4512"
+        },
+        "25": {
+          "text": "Flow\nsetting",
+          "font_pt": 16
+        },
+        "26": {
+          "text": "Heat",
+          "font_pt": 12
+        },
+        "27": {
+          "text": "Power",
+          "font_pt": 11
+        },
+        "28": {
+          "text": "Limit",
+          "font_pt": 12
+        },
+        "29": {
+          "text": "Choice",
+          "font_pt": 10.5
+        },
+        "31": {
+          "text": "Screen for temperature",
+          "font_pt": 14,
+          "color": "164C85"
+        },
+        "32": {
+          "text": "At 2 and 4 L/min, the peak exceeds 70 °C.",
+          "font_pt": 11
+        },
+        "33": {
+          "text": "Compare pump power",
+          "font_pt": 14,
+          "color": "164C85"
+        },
+        "34": {
+          "text": "At 6, 8 and 10 L/min, the pump draws 32, 54 and 85 W.",
+          "font_pt": 10
+        },
+        "36": {
+          "text": "Three of the five settings meet the limit.",
+          "font_pt": 12.5,
+          "color": "164C85"
+        },
+        "37": {
+          "text": "6 L/min saves 22 W compared with 8 L/min.",
+          "font_pt": 12,
+          "color": "164C85"
+        }
+      },
+      "charts": {
+        "10": {
+          "categories": [
+            "2",
+            "4",
+            "6",
+            "8",
+            "10"
+          ],
+          "series": [
+            {
+              "name": "Peak temperature (°C)",
+              "values": [
+                84,
+                75,
+                68,
+                64,
+                62
+              ]
+            }
+          ],
+          "axis": {
+            "min": 0,
+            "max": 100,
+            "step": 20
+          },
+          "label_format": "0"
+        },
+        "17": {
+          "categories": [
+            "2",
+            "4",
+            "6",
+            "8",
+            "10"
+          ],
+          "series": [
+            {
+              "name": "Pump power (W)",
+              "values": [
+                8,
+                17,
+                32,
+                54,
+                85
+              ]
+            }
+          ],
+          "axis": {
+            "min": 0,
+            "max": 100,
+            "step": 20
+          },
+          "label_format": "0"
+        }
+      },
+      "notes": "This teaching example uses simulated measurements. Only the five tested settings are compared. The peak temperature must stay at or below 70 °C.",
+      "design": {
+        "title_band": {
+          "top": "3286D6",
+          "bottom": "114591"
+        },
+        "group_names": {
+          "1001": "Evidence",
+          "1002": "Peak temperature",
+          "1003": "Pump power",
+          "1004": "Operating point",
+          "1005": "Decision"
+        },
+        "omit": [
+          "7",
+          "8",
+          "9",
+          "14",
+          "15",
+          "16"
+        ],
+        "boxes_pt": {
+          "10": [
+            72,
+            140,
+            230,
+            137
+          ],
+          "17": [
+            658,
+            140,
+            230,
+            137
+          ],
+          "6": [
+            41,
+            94,
+            302,
+            38
+          ],
+          "13": [
+            618,
+            94,
+            302,
+            38
+          ],
+          "11": [
+            51,
+            281,
+            292,
+            24
+          ],
+          "18": [
+            617,
+            281,
+            292,
+            24
+          ],
+          "12": [
+            68,
+            308,
+            260,
+            37
+          ],
+          "19": [
+            632,
+            308,
+            260,
+            37
+          ],
+          "34": [
+            505,
+            399,
+            398,
+            34
+          ]
+        },
+        "source": "Simulated data. Heat load and inlet water temperature are constant across the five flow settings."
+      }
+    }
+  ]
+}

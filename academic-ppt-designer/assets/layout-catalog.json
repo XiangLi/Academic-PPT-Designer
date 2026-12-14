@@ -1,0 +1,1341 @@
+{
+  "version": 1,
+  "paths_relative_to": "SKILL.md",
+  "aspect_ratio": "16:9",
+  "bounds": "x,y,width,height in percent of slide width or height, before group transforms of any child",
+  "overview": "assets/previews/overview.jpg",
+  "layouts": [
+    {
+      "id": "01",
+      "name": "青蓝酒红中轴对称分栏",
+      "family": "中心与两翼",
+      "use": "核心机制与两组证据",
+      "region_guide": "横向约 23 / 54 / 23",
+      "palette": [
+        "#1B5B7E",
+        "#A02933",
+        "#C4E2F3"
+      ],
+      "palette_guide": "青蓝标出机制和分组，酒红只标关键作用。两侧图框等高，证据量悬殊时把长说明移到备注。",
+      "rule": "references/layouts/layout-01.md",
+      "template": "assets/templates/layout-01.pptx",
+      "preview": "assets/previews/layout-01.png",
+      "groups": [
+        {
+          "name": "研究边界",
+          "shape_id": 1001,
+          "box_pct": [
+            6.25,
+            11.25,
+            87.5,
+            80.83
+          ],
+          "text_objects": 0,
+          "role": "外圈限定共同研究条件，避免与两翼图例竞争"
+        },
+        {
+          "name": "标题区",
+          "shape_id": 1002,
+          "box_pct": [
+            13.67,
+            16.53,
+            72.66,
+            5.83
+          ],
+          "text_objects": 3,
+          "role": "两端列研究条件，中间用一句话关联两侧证据"
+        },
+        {
+          "name": "作用机制",
+          "shape_id": 1003,
+          "box_pct": [
+            29.22,
+            23.19,
+            41.56,
+            49.31
+          ],
+          "text_objects": 9,
+          "role": "中央放机制名称，成对节点写影响因素或结果，底端落到可检验的问题"
+        },
+        {
+          "name": "设备证据",
+          "shape_id": 1004,
+          "box_pct": [
+            3.67,
+            30.0,
+            22.66,
+            39.44
+          ],
+          "text_objects": 5,
+          "role": "左图给证据 A，短标签写采样条件"
+        },
+        {
+          "name": "质量证据",
+          "shape_id": 1005,
+          "box_pct": [
+            73.67,
+            30.0,
+            22.66,
+            39.44
+          ],
+          "text_objects": 5,
+          "role": "右图给证据 B，图注与左侧层级一致"
+        },
+        {
+          "name": "分析目标",
+          "shape_id": 1006,
+          "box_pct": [
+            8.52,
+            74.31,
+            82.97,
+            19.03
+          ],
+          "text_objects": 3,
+          "role": "下方三处只留材料真正支持的分析目标"
+        }
+      ],
+      "standalone_text": [
+        {
+          "name": "Title",
+          "shape_id": 5,
+          "box_pct": [
+            27.42,
+            6.39,
+            45.16,
+            8.19
+          ]
+        }
+      ],
+      "sample_charts": [
+        {
+          "group": "设备证据",
+          "name": "设备证据|示例图表_26",
+          "shape_id": 27
+        },
+        {
+          "group": "质量证据",
+          "name": "质量证据|示例图表_33",
+          "shape_id": 34
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "name": "藏蓝浅蓝环形辐射",
+      "family": "中心与两翼",
+      "use": "同一个目标的多条研究路径",
+      "region_guide": "横向约 28 / 44 / 28",
+      "palette": [
+        "#013366",
+        "#5CACFE",
+        "#D3E8FE"
+      ],
+      "palette_guide": "藏蓝承载主轴与总目标，浅蓝承载次级节点。主分支可用粗箭头，辅助关系用细线。",
+      "rule": "references/layouts/layout-02.md",
+      "template": "assets/templates/layout-02.pptx",
+      "preview": "assets/previews/layout-02.png",
+      "groups": [
+        {
+          "name": "研究路径",
+          "shape_id": 1001,
+          "box_pct": [
+            25.7,
+            14.58,
+            48.59,
+            63.89
+          ],
+          "text_objects": 9,
+          "role": "中央写总目标，分开主要路径、子任务和约束"
+        },
+        {
+          "name": "生产路径",
+          "shape_id": 1002,
+          "box_pct": [
+            3.67,
+            16.25,
+            23.28,
+            65.28
+          ],
+          "text_objects": 7,
+          "role": "左侧列路径 A 及其输入和可交付结果"
+        },
+        {
+          "name": "设备路径",
+          "shape_id": 1003,
+          "box_pct": [
+            73.05,
+            16.25,
+            23.28,
+            65.28
+          ],
+          "text_objects": 7,
+          "role": "右侧用相同粒度列路径 B，避免暗示与左侧有先后关系"
+        },
+        {
+          "name": "结论",
+          "shape_id": 1004,
+          "box_pct": [
+            4.84,
+            86.11,
+            90.31,
+            8.33
+          ],
+          "text_objects": 1,
+          "role": "写出两条路径如何共同服务目标"
+        }
+      ],
+      "standalone_text": [
+        {
+          "name": "Title",
+          "shape_id": 2,
+          "box_pct": [
+            21.72,
+            4.31,
+            56.56,
+            7.78
+          ]
+        }
+      ],
+      "sample_charts": []
+    },
+    {
+      "id": "03",
+      "name": "渐变蓝橙中心聚合",
+      "family": "中心与两翼",
+      "use": "两类信息如何共同支持决策",
+      "region_guide": "横向约 35 / 30 / 35",
+      "palette": [
+        "#1457A4",
+        "#EB7E33",
+        "#68A1E9",
+        "#D6E7F8"
+      ],
+      "palette_guide": "标题上亮下深，正文以蓝色区分层级。橙色指向同一类关键变量，浅蓝弧形只限定分组范围。",
+      "rule": "references/layouts/layout-03.md",
+      "template": "assets/templates/layout-03.pptx",
+      "preview": "assets/previews/layout-03.png",
+      "groups": [
+        {
+          "name": "左右弧带",
+          "shape_id": 1001,
+          "box_pct": [
+            4.92,
+            20.42,
+            90.16,
+            43.89
+          ],
+          "text_objects": 0,
+          "role": "弧线做分区背景，不承载数据含义"
+        },
+        {
+          "name": "状态监测",
+          "shape_id": 1002,
+          "box_pct": [
+            8.52,
+            18.06,
+            24.53,
+            45.28
+          ],
+          "text_objects": 6,
+          "role": "左图写第一类输入、测量条件及提取指标"
+        },
+        {
+          "name": "质量监测",
+          "shape_id": 1003,
+          "box_pct": [
+            66.95,
+            18.06,
+            24.53,
+            45.28
+          ],
+          "text_objects": 6,
+          "role": "右图写第二类输入、测量条件及提取指标"
+        },
+        {
+          "name": "融合机制",
+          "shape_id": 1004,
+          "box_pct": [
+            32.27,
+            17.92,
+            35.47,
+            47.36
+          ],
+          "text_objects": 5,
+          "role": "核心菱形用短语概括判断，外圈按两侧输入和模型功能分配"
+        },
+        {
+          "name": "决策输出",
+          "shape_id": 1005,
+          "box_pct": [
+            4.3,
+            65.42,
+            91.41,
+            26.94
+          ],
+          "text_objects": 6,
+          "role": "下方区分决策条件和动作。仅有一个输出时合并两栏"
+        }
+      ],
+      "standalone_text": [
+        {
+          "name": "Title",
+          "shape_id": 3,
+          "box_pct": [
+            13.52,
+            7.64,
+            72.97,
+            8.19
+          ]
+        }
+      ],
+      "sample_charts": [
+        {
+          "group": "状态监测",
+          "name": "状态监测|示例图表_9",
+          "shape_id": 10
+        },
+        {
+          "group": "质量监测",
+          "name": "质量监测|示例图表_16",
+          "shape_id": 17
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "name": "靛蓝红心多环联动",
+      "family": "并列与对照",
+      "use": "两种方法共享一个评价基准",
+      "region_guide": "横向约 31 / 38 / 31",
+      "palette": [
+        "#2C509D",
+        "#B60607",
+        "#A0B3E3"
+      ],
+      "palette_guide": "靛蓝区分环段，红色短标签点出两种方法的名称。同位置的环段承载可比较内容。",
+      "rule": "references/layouts/layout-04.md",
+      "template": "assets/templates/layout-04.pptx",
+      "preview": "assets/previews/layout-04.png",
+      "groups": [
+        {
+          "name": "共同基准",
+          "shape_id": 1001,
+          "box_pct": [
+            7.97,
+            14.31,
+            84.06,
+            71.81
+          ],
+          "text_objects": 5,
+          "role": "上端列同一输入，中间写共享样本或标准，下端列指标"
+        },
+        {
+          "name": "数据模型",
+          "shape_id": 1002,
+          "box_pct": [
+            8.2,
+            18.75,
+            31.88,
+            59.58
+          ],
+          "text_objects": 7,
+          "role": "左环列方法 A 的组成或步骤，红心写名称"
+        },
+        {
+          "name": "机理模型",
+          "shape_id": 1003,
+          "box_pct": [
+            59.92,
+            18.75,
+            31.88,
+            59.58
+          ],
+          "text_objects": 7,
+          "role": "右环按相同顺序放方法 B，对齐可比位置"
+        }
+      ],
+      "standalone_text": [
+        {
+          "name": "Title",
+          "shape_id": 2,
+          "box_pct": [
+            23.75,
+            4.58,
+            52.5,
+            7.5
+          ]
+        },
+        {
+          "name": "对照说明|统一数据范围、误差定义与评价尺度_36",
+          "shape_id": 37,
+          "box_pct": [
+            12.5,
+            87.64,
+            75.0,
+            6.39
+          ]
+        }
+      ],
+      "sample_charts": []
+    },
+    {
+      "id": "05",
+      "name": "蓝橙三栏双向汇聚",
+      "family": "中心与两翼",
+      "use": "两侧案例汇入同一研究问题",
+      "region_guide": "横向约 25 / 50 / 25",
+      "palette": [
+        "#0450A1",
+        "#EB7D33",
+        "#F9E0CE"
+      ],
+      "palette_guide": "蓝色用于并列项，橙色保留给中心和关键干预。外侧箭头与中栏中心对齐。",
+      "rule": "references/layouts/layout-05.md",
+      "template": "assets/templates/layout-05.pptx",
+      "preview": "assets/previews/layout-05.png",
+      "groups": [
+        {
+          "name": "诊断依据",
+          "shape_id": 1001,
+          "box_pct": [
+            34.45,
+            16.53,
+            31.09,
+            58.47
+          ],
+          "text_objects": 6,
+          "role": "中栏放核心问题、证据解释、候选原因与适用条件"
+        },
+        {
+          "name": "运行记录",
+          "shape_id": 1002,
+          "box_pct": [
+            3.59,
+            18.33,
+            28.91,
+            54.72
+          ],
+          "text_objects": 5,
+          "role": "左侧用记录 A 说明发现了什么"
+        },
+        {
+          "name": "检验记录",
+          "shape_id": 1003,
+          "box_pct": [
+            67.5,
+            18.33,
+            28.91,
+            54.72
+          ],
+          "text_objects": 5,
+          "role": "右侧用记录 B 交叉核对，独立标注样本范围"
+        },
+        {
+          "name": "干预措施",
+          "shape_id": 1004,
+          "box_pct": [
+            7.11,
+            76.94,
+            85.55,
+            15.83
+          ],
+          "text_objects": 4,
+          "role": "将干预动作对应到依据，无干预证据时改为验证任务"
+        }
+      ],
+      "standalone_text": [
+        {
+          "name": "Title",
+          "shape_id": 3,
+          "box_pct": [
+            23.98,
+            4.72,
+            52.03,
+            7.78
+          ]
+        }
+      ],
+      "sample_charts": [
+        {
+          "group": "运行记录",
+          "name": "运行记录|示例图表_14",
+          "shape_id": 15
+        },
+        {
+          "group": "检验记录",
+          "name": "检验记录|示例图表_22",
+          "shape_id": 23
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "name": "深蓝浅紫阶梯递进",
+      "family": "流程与分层",
+      "use": "依次推进的四个研究步骤",
+      "region_guide": "四段等宽，各约 25%",
+      "palette": [
+        "#1A2788",
+        "#E0E2F8",
+        "#CB6C6C"
+      ],
+      "palette_guide": "深蓝定义步骤主线与序号，浅紫色带概括阶段。辅助反馈用细红线，与正向步骤分开。",
+      "rule": "references/layouts/layout-06.md",
+      "template": "assets/templates/layout-06.pptx",
+      "preview": "assets/previews/layout-06.png",
+      "groups": [
+        {
+          "name": "阶段划分",
+          "shape_id": 1001,
+          "box_pct": [
+            6.33,
+            14.17,
+            87.11,
+            6.39
+          ],
+          "text_objects": 3,
+          "role": "概括相邻步骤所属阶段，避免与下方序号错位"
+        },
+        {
+          "name": "阶段1",
+          "shape_id": 1002,
+          "box_pct": [
+            4.53,
+            33.47,
+            22.73,
+            41.53
+          ],
+          "text_objects": 6,
+          "role": "明确输入与采集条件，底部写输出物"
+        },
+        {
+          "name": "阶段2",
+          "shape_id": 1003,
+          "box_pct": [
+            27.27,
+            29.03,
+            22.73,
+            45.97
+          ],
+          "text_objects": 7,
+          "role": "写转换方法及中间变量，使上一步输出可追踪"
+        },
+        {
+          "name": "阶段3",
+          "shape_id": 1004,
+          "box_pct": [
+            50.0,
+            24.58,
+            22.73,
+            50.42
+          ],
+          "text_objects": 6,
+          "role": "写识别或分析步骤，证据图只展示本步结果"
+        },
+        {
+          "name": "阶段4",
+          "shape_id": 1005,
+          "box_pct": [
+            72.73,
+            20.14,
+            21.8,
+            54.86
+          ],
+          "text_objects": 8,
+          "role": "用分支条件对应动作，不能把不同分支串联"
+        },
+        {
+          "name": "反馈条件",
+          "shape_id": 1006,
+          "box_pct": [
+            4.53,
+            75.28,
+            90.94,
+            16.25
+          ],
+          "text_objects": 3,
+          "role": "标明反馈变量和回到哪一步。无反馈时删去返回箭头，改列边界条件"
+        }
+      ],
+      "standalone_text": [
+        {
+          "name": "Title",
+          "shape_id": 2,
+          "box_pct": [
+            20.31,
+            4.03,
+            59.38,
+            7.5
+          ]
+        }
+      ],
+      "sample_charts": [
+        {
+          "group": "阶段3",
+          "name": "阶段3|示例图表_31",
+          "shape_id": 32
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "name": "蓝紫青绿矩阵分区",
+      "family": "并列与对照",
+      "use": "多个模块在不同层级上的对应关系",
+      "region_guide": "中部三列约 28 / 35 / 37",
+      "palette": [
+        "#454C8D",
+        "#3AA1C9",
+        "#D3624E",
+        "#DDEBF3"
+      ],
+      "palette_guide": "青色、蓝紫区分模块，橙红只提示跨列的关键动作。短语放格内，长句放横向结论栏。",
+      "rule": "references/layouts/layout-07.md",
+      "template": "assets/templates/layout-07.pptx",
+      "preview": "assets/previews/layout-07.png",
+      "groups": [
+        {
+          "name": "纵向分类",
+          "shape_id": 1001,
+          "box_pct": [
+            3.59,
+            15.42,
+            7.73,
+            67.64
+          ],
+          "text_objects": 2,
+          "role": "先确定行维度，再填各列"
+        },
+        {
+          "name": "数据采集",
+          "shape_id": 1002,
+          "box_pct": [
+            12.66,
+            15.42,
+            26.72,
+            67.64
+          ],
+          "text_objects": 8,
+          "role": "第一列依次填方法、检查点和产出"
+        },
+        {
+          "name": "模型计算",
+          "shape_id": 1003,
+          "box_pct": [
+            40.7,
+            15.42,
+            26.72,
+            67.64
+          ],
+          "text_objects": 8,
+          "role": "第二列与第一列逐行对应，缺失值注明原因"
+        },
+        {
+          "name": "现场应用",
+          "shape_id": 1004,
+          "box_pct": [
+            68.75,
+            15.42,
+            26.72,
+            67.64
+          ],
+          "text_objects": 8,
+          "role": "第三列保持相同维度和描述粒度"
+        },
+        {
+          "name": "模块关系",
+          "shape_id": 1005,
+          "box_pct": [
+            12.27,
+            45.97,
+            83.28,
+            7.08
+          ],
+          "text_objects": 3,
+          "role": "确有流程时写列间交接物，否则去箭头改为列标签"
+        }
+      ],
+      "standalone_text": [
+        {
+          "name": "Title",
+          "shape_id": 2,
+          "box_pct": [
+            21.41,
+            4.44,
+            57.19,
+            7.22
+          ]
+        },
+        {
+          "name": "反馈说明|现场反馈用于更新样本标签与模型参数_43",
+          "shape_id": 44,
+          "box_pct": [
+            13.28,
+            86.53,
+            81.25,
+            6.53
+          ]
+        }
+      ],
+      "sample_charts": []
+    },
+    {
+      "id": "08",
+      "name": "亮蓝金黄菱形放射",
+      "family": "中心与两翼",
+      "use": "两个尺度围绕一个模型展开",
+      "region_guide": "横向约 34 / 32 / 34",
+      "palette": [
+        "#0464CA",
+        "#D0AC21",
+        "#83B6E2",
+        "#DEEBF7"
+      ],
+      "palette_guide": "亮蓝保留给核心和端点，金色用于短标签。金色浅底采用深色文字，避免细白字。",
+      "rule": "references/layouts/layout-08.md",
+      "template": "assets/templates/layout-08.pptx",
+      "preview": "assets/previews/layout-08.png",
+      "groups": [
+        {
+          "name": "尺度联系",
+          "shape_id": 1001,
+          "box_pct": [
+            6.8,
+            18.75,
+            86.41,
+            58.19
+          ],
+          "text_objects": 2,
+          "role": "中心放模型名称，上方交代两个尺度的对应条件"
+        },
+        {
+          "name": "微观表征",
+          "shape_id": 1002,
+          "box_pct": [
+            4.14,
+            17.15,
+            32.73,
+            50.21
+          ],
+          "text_objects": 7,
+          "role": "左端写尺度 A，列观测量与获取手段"
+        },
+        {
+          "name": "宏观响应",
+          "shape_id": 1003,
+          "box_pct": [
+            63.12,
+            17.15,
+            32.73,
+            50.21
+          ],
+          "text_objects": 7,
+          "role": "右端写尺度 B，按可比关系排列响应量"
+        },
+        {
+          "name": "模型检验",
+          "shape_id": 1004,
+          "box_pct": [
+            6.95,
+            76.53,
+            86.09,
+            16.25
+          ],
+          "text_objects": 4,
+          "role": "底部写拟合、独立验证与适用条件。未验证时明确标注计划"
+        }
+      ],
+      "standalone_text": [
+        {
+          "name": "Title",
+          "shape_id": 3,
+          "box_pct": [
+            4.22,
+            6.39,
+            91.56,
+            8.19
+          ]
+        }
+      ],
+      "sample_charts": []
+    },
+    {
+      "id": "09",
+      "name": "靛蓝红绿多色环形网络",
+      "family": "关系网络",
+      "use": "多种要素共同作用于一个系统",
+      "region_guide": "横向约 31 / 38 / 31",
+      "palette": [
+        "#2A34AF",
+        "#3A6A5A",
+        "#BD0102",
+        "#F7CE45"
+      ],
+      "palette_guide": "靛蓝作为结构色。绿、红、黄各对应一个稳定角色，配文字标签解释含义。",
+      "rule": "references/layouts/layout-09.md",
+      "template": "assets/templates/layout-09.pptx",
+      "preview": "assets/previews/layout-09.png",
+      "groups": [
+        {
+          "name": "系统边界",
+          "shape_id": 1001,
+          "box_pct": [
+            5.08,
+            14.86,
+            89.61,
+            68.19
+          ],
+          "text_objects": 9,
+          "role": "中心写系统目标，外围按类别分配要素，顶端划定边界"
+        },
+        {
+          "name": "输入维度",
+          "shape_id": 1002,
+          "box_pct": [
+            4.14,
+            27.22,
+            28.36,
+            52.36
+          ],
+          "text_objects": 8,
+          "role": "左列记录给定输入与约束"
+        },
+        {
+          "name": "结果维度",
+          "shape_id": 1003,
+          "box_pct": [
+            67.19,
+            27.22,
+            28.59,
+            52.36
+          ],
+          "text_objects": 8,
+          "role": "右列记录响应与评价指标，明确单位"
+        },
+        {
+          "name": "结果",
+          "shape_id": 1004,
+          "box_pct": [
+            6.88,
+            86.39,
+            86.25,
+            6.81
+          ],
+          "text_objects": 3,
+          "role": "列最重要的系统关联或可执行的分析任务"
+        }
+      ],
+      "standalone_text": [
+        {
+          "name": "Title",
+          "shape_id": 2,
+          "box_pct": [
+            16.41,
+            4.44,
+            67.19,
+            7.5
+          ]
+        }
+      ],
+      "sample_charts": []
+    },
+    {
+      "id": "10",
+      "name": "蓝绿红双柱对照",
+      "family": "并列与对照",
+      "use": "两个对象按相同层级逐项比较",
+      "region_guide": "横向约 38 / 24 / 38",
+      "palette": [
+        "#2451AC",
+        "#C15251",
+        "#70AE96",
+        "#9EB2DD"
+      ],
+      "palette_guide": "蓝色建立层次，红色标记差异或关键条件，绿色承担同类指标。圆柱侧面保留浅色。",
+      "rule": "references/layouts/layout-10.md",
+      "template": "assets/templates/layout-10.pptx",
+      "preview": "assets/previews/layout-10.png",
+      "groups": [
+        {
+          "name": "定期维护",
+          "shape_id": 1001,
+          "box_pct": [
+            4.69,
+            14.31,
+            33.91,
+            70.42
+          ],
+          "text_objects": 9,
+          "role": "左柱顶部写对象 A，中间各层写属性，底部写其结果"
+        },
+        {
+          "name": "按状态维护",
+          "shape_id": 1002,
+          "box_pct": [
+            61.41,
+            14.31,
+            33.91,
+            70.42
+          ],
+          "text_objects": 9,
+          "role": "右柱放对象 B，同层信息口径与左柱一致"
+        },
+        {
+          "name": "比较标准",
+          "shape_id": 1003,
+          "box_pct": [
+            38.98,
+            35.14,
+            22.03,
+            35.83
+          ],
+          "text_objects": 3,
+          "role": "中间逐行给共同维度，位置与两柱对应，差值标明基准"
+        }
+      ],
+      "standalone_text": [
+        {
+          "name": "Title",
+          "shape_id": 2,
+          "box_pct": [
+            20.86,
+            4.17,
+            58.28,
+            7.64
+          ]
+        },
+        {
+          "name": "比较结论|统一比较条件下的维护费用、停机时长与缺货损失_45",
+          "shape_id": 46,
+          "box_pct": [
+            6.72,
+            87.36,
+            86.56,
+            5.69
+          ]
+        }
+      ],
+      "sample_charts": []
+    },
+    {
+      "id": "11",
+      "name": "青绿紫蓝横带分层",
+      "family": "流程与分层",
+      "use": "总目标、研究任务和阶段成果",
+      "region_guide": "左侧索引约 18%，内容约 82%",
+      "palette": [
+        "#469FB7",
+        "#6F619F",
+        "#196CAE",
+        "#BE0001"
+      ],
+      "palette_guide": "紫色概括目标，青色组织方法，蓝色标出层级。红色仅突出关键里程碑。",
+      "rule": "references/layouts/layout-11.md",
+      "template": "assets/templates/layout-11.pptx",
+      "preview": "assets/previews/layout-11.png",
+      "groups": [
+        {
+          "name": "总体目标",
+          "shape_id": 1001,
+          "box_pct": [
+            4.22,
+            14.58,
+            90.55,
+            23.33
+          ],
+          "text_objects": 2,
+          "role": "首行标题和一句总目标"
+        },
+        {
+          "name": "研究任务",
+          "shape_id": 1002,
+          "box_pct": [
+            4.22,
+            40.0,
+            90.55,
+            23.33
+          ],
+          "text_objects": 2,
+          "role": "第二行说明任务如何支撑目标"
+        },
+        {
+          "name": "阶段成果",
+          "shape_id": 1003,
+          "box_pct": [
+            4.22,
+            67.92,
+            90.55,
+            13.75
+          ],
+          "text_objects": 2,
+          "role": "第三行说明交付物与判定依据"
+        },
+        {
+          "name": "总体目标分解",
+          "shape_id": 1004,
+          "box_pct": [
+            19.14,
+            24.44,
+            75.39,
+            13.06
+          ],
+          "text_objects": 5,
+          "role": "按任务分解目标，只有存在依赖时才串联"
+        },
+        {
+          "name": "并行任务",
+          "shape_id": 1005,
+          "box_pct": [
+            18.91,
+            49.03,
+            75.94,
+            13.75
+          ],
+          "text_objects": 6,
+          "role": "为各并行模块写方法与交付物"
+        },
+        {
+          "name": "成果时间轴",
+          "shape_id": 1006,
+          "box_pct": [
+            19.14,
+            75.83,
+            75.23,
+            15.42
+          ],
+          "text_objects": 8,
+          "role": "用真实时间或阶段顺序排列成果。不存在顺序时改成并排验收项"
+        }
+      ],
+      "standalone_text": [
+        {
+          "name": "Title",
+          "shape_id": 2,
+          "box_pct": [
+            17.81,
+            4.31,
+            64.3,
+            7.22
+          ]
+        }
+      ],
+      "sample_charts": []
+    },
+    {
+      "id": "12",
+      "name": "蓝绿红立体透视分层",
+      "family": "流程与分层",
+      "use": "上层原理、中层模块与底层验证",
+      "region_guide": "纵向约 45 / 32 / 23",
+      "palette": [
+        "#2451AC",
+        "#3D8D71",
+        "#BC5453",
+        "#E0E8F5"
+      ],
+      "palette_guide": "蓝色定义理论，绿色对应实现，红色提示验证。图表、公式和正文排在正面，侧面只放短标签。",
+      "rule": "references/layouts/layout-12.md",
+      "template": "assets/templates/layout-12.pptx",
+      "preview": "assets/previews/layout-12.png",
+      "groups": [
+        {
+          "name": "理论层",
+          "shape_id": 1001,
+          "box_pct": [
+            8.2,
+            15.42,
+            83.44,
+            26.11
+          ],
+          "text_objects": 6,
+          "role": "明确假设、边界和上层传递给模型的变量"
+        },
+        {
+          "name": "模型层",
+          "shape_id": 1002,
+          "box_pct": [
+            8.2,
+            43.89,
+            83.44,
+            23.06
+          ],
+          "text_objects": 7,
+          "role": "依次对应实现模块与各自输出，标明模块间依赖"
+        },
+        {
+          "name": "验证层",
+          "shape_id": 1003,
+          "box_pct": [
+            8.2,
+            39.58,
+            83.44,
+            50.28
+          ],
+          "text_objects": 5,
+          "role": "用实验、基准或敏感性分析验证上层命题，区分完成与计划"
+        }
+      ],
+      "standalone_text": [
+        {
+          "name": "Title",
+          "shape_id": 2,
+          "box_pct": [
+            17.27,
+            4.72,
+            65.47,
+            7.5
+          ]
+        }
+      ],
+      "sample_charts": []
+    },
+    {
+      "id": "13",
+      "name": "墨绿紫红循环箭头",
+      "family": "关系网络",
+      "use": "有真实反馈的循环过程",
+      "region_guide": "横向约 28 / 44 / 28",
+      "palette": [
+        "#326675",
+        "#4E58A6",
+        "#A80000",
+        "#EE891C"
+      ],
+      "palette_guide": "墨绿保持标题与核心一致。橙、红、紫标识三个环节，箭头首尾沿同一方向连续排列。",
+      "rule": "references/layouts/layout-13.md",
+      "template": "assets/templates/layout-13.pptx",
+      "preview": "assets/previews/layout-13.png",
+      "groups": [
+        {
+          "name": "循环路径",
+          "shape_id": 1001,
+          "box_pct": [
+            31.64,
+            17.22,
+            36.72,
+            65.28
+          ],
+          "text_objects": 4,
+          "role": "中心写迭代目标，沿三段弧线依次写操作、评估与更新"
+        },
+        {
+          "name": "输入条件",
+          "shape_id": 1002,
+          "box_pct": [
+            4.77,
+            21.39,
+            28.52,
+            57.22
+          ],
+          "text_objects": 5,
+          "role": "左侧写初值、可调参数及新一轮输入"
+        },
+        {
+          "name": "验证条件",
+          "shape_id": 1003,
+          "box_pct": [
+            66.64,
+            21.39,
+            28.59,
+            57.22
+          ],
+          "text_objects": 5,
+          "role": "右侧给评价数据与停止条件，未提供阈值时不补数值"
+        },
+        {
+          "name": "迭代结果",
+          "shape_id": 1004,
+          "box_pct": [
+            6.88,
+            83.75,
+            86.25,
+            10.0
+          ],
+          "text_objects": 1,
+          "role": "用一句话点明本轮哪项输出改变下轮哪项输入"
+        }
+      ],
+      "standalone_text": [
+        {
+          "name": "Title",
+          "shape_id": 3,
+          "box_pct": [
+            12.19,
+            5.56,
+            75.62,
+            7.92
+          ]
+        }
+      ],
+      "sample_charts": []
+    },
+    {
+      "id": "14",
+      "name": "深蓝红箭头多路汇聚",
+      "family": "中心与两翼",
+      "use": "多路输入共同决定一项输出",
+      "region_guide": "横向约 32 / 36 / 32",
+      "palette": [
+        "#1A278A",
+        "#B42527",
+        "#E8E9FA"
+      ],
+      "palette_guide": "标题和侧栏用深蓝，红箭头仅用于关键传递路径。浅紫底色把共享条件与输出区分开。",
+      "rule": "references/layouts/layout-14.md",
+      "template": "assets/templates/layout-14.pptx",
+      "preview": "assets/previews/layout-14.png",
+      "groups": [
+        {
+          "name": "共用条件",
+          "shape_id": 1001,
+          "box_pct": [
+            7.73,
+            15.42,
+            84.53,
+            64.44
+          ],
+          "text_objects": 4,
+          "role": "顶栏写同步、换算或共同假设，避免混用不可比输入"
+        },
+        {
+          "name": "观测分支",
+          "shape_id": 1002,
+          "box_pct": [
+            10.94,
+            39.86,
+            32.5,
+            28.89
+          ],
+          "text_objects": 4,
+          "role": "左侧给数据源 A 及其误差和约束"
+        },
+        {
+          "name": "模型分支",
+          "shape_id": 1003,
+          "box_pct": [
+            56.56,
+            39.86,
+            32.5,
+            28.89
+          ],
+          "text_objects": 4,
+          "role": "右侧给数据源 B 及其可信条件，权重必须有来源"
+        },
+        {
+          "name": "校正核心",
+          "shape_id": 1004,
+          "box_pct": [
+            11.41,
+            39.03,
+            77.03,
+            37.5
+          ],
+          "text_objects": 4,
+          "role": "中心放融合方法或结果，下方分别写输出和检验步骤"
+        }
+      ],
+      "standalone_text": [
+        {
+          "name": "Title",
+          "shape_id": 2,
+          "box_pct": [
+            13.28,
+            4.44,
+            73.44,
+            7.22
+          ]
+        },
+        {
+          "name": "反馈输出|将校正结果作为下一时刻的预测起点_26",
+          "shape_id": 27,
+          "box_pct": [
+            13.59,
+            84.31,
+            72.81,
+            7.92
+          ]
+        }
+      ],
+      "sample_charts": []
+    },
+    {
+      "id": "15",
+      "name": "紫红双环对称联动",
+      "family": "并列与对照",
+      "use": "两个机制之间的相互影响",
+      "region_guide": "横向约 27 / 46 / 27",
+      "palette": [
+        "#68227C",
+        "#BF0001",
+        "#DCC6E1"
+      ],
+      "palette_guide": "紫色负责结构，红色突出两个核心对象。两环大小相同，交叉点预留空间标出作用方向。",
+      "rule": "references/layouts/layout-15.md",
+      "template": "assets/templates/layout-15.pptx",
+      "preview": "assets/previews/layout-15.png",
+      "groups": [
+        {
+          "name": "协同关系",
+          "shape_id": 1001,
+          "box_pct": [
+            8.44,
+            15.69,
+            83.05,
+            71.11
+          ],
+          "text_objects": 3,
+          "role": "顶部划分双方边界，标明联系的共同条件"
+        },
+        {
+          "name": "机理推导",
+          "shape_id": 1002,
+          "box_pct": [
+            4.45,
+            29.72,
+            44.74,
+            43.33
+          ],
+          "text_objects": 7,
+          "role": "左环写对象 A，外侧保留其模型假设和适用范围"
+        },
+        {
+          "name": "实验证据",
+          "shape_id": 1003,
+          "box_pct": [
+            50.81,
+            29.72,
+            44.74,
+            43.33
+          ],
+          "text_objects": 7,
+          "role": "右环写对象 B，外侧列验证对象和控制条件"
+        },
+        {
+          "name": "双向反馈",
+          "shape_id": 1004,
+          "box_pct": [
+            10.47,
+            38.61,
+            79.06,
+            55.14
+          ],
+          "text_objects": 4,
+          "role": "两条路径分别写传递量及方向，底部总结交叉验证结论"
+        }
+      ],
+      "standalone_text": [
+        {
+          "name": "Title",
+          "shape_id": 3,
+          "box_pct": [
+            21.72,
+            5.83,
+            56.56,
+            7.5
+          ]
+        }
+      ],
+      "sample_charts": []
+    }
+  ]
+}
