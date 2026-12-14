@@ -1,43 +1,45 @@
-![Academic PPT Designer](docs/images/banner-en.png)
+[![三项研究的六页 PPT 总览：中国旅游业投入产出效率、乡村旅游与乡村振兴、区域物流网络与运力优化](docs/images/six-slide-overview.jpg)](docs/images/six-slide-overview.jpg?raw=true)
 
-**English** · [简体中文](README_ZH.md)　·　[Five-slide demo · 中文](examples/cooling/showcase.pptx)　·　[All layouts](academic-ppt-designer/assets/previews/overview.jpg)　·　[MIT](LICENSE)
+**简体中文** · [English](README_EN.md)　·　[查看原图](docs/images/six-slide-overview.jpg?raw=true)　·　[15 套版式](academic-ppt-designer/assets/previews/overview.jpg)　·　[安装指南](#安装到-codex)　·　[MIT](LICENSE)
 
-[![Finding the lowest-power flow setting that keeps peak temperature under 70 °C](examples/cooling/english.png)](examples/cooling/english.pptx)
+**Academic PPT Designer** 是一个 Codex Skill。它引导 Codex 从论文、图表或已有演示中提炼问题、核对依据、选择版式并填写页面计划。配套脚本把计划生成可编辑 PPTX。你也可以只下载上面的模板，直接在 PowerPoint 中修改。
 
-**Which flow setting uses the least power?** In this simulation, three settings meet the 70 °C limit. At 6 L/min, the pump draws 22 W less than at 8 L/min. Select the slide to open the editable [English example](examples/cooling/english.pptx).
+## 五页示例 · 如何选择冷却水流量？
 
-| 06 · Screen the settings | 10 · Compare two operating points |
+[![哪一档冷却水流量既能控制温度又能降低泵功率？](examples/cooling/page-1.png)](examples/cooling/showcase.pptx)
+
+**五档流量，哪一档更省电？** 在这组模拟数据中，三档流量满足 70 °C 的温度上限。6 L/min 时水泵功率最低，比 8 L/min 低 22 W。[下载可编辑的五页 PowerPoint](examples/cooling/showcase.pptx)。
+
+| 06 · 如何筛选工况 | 10 · 多降 4 °C 要付出多少功率 |
 |:---:|:---:|
-| [![Four steps from test conditions to operating point](examples/cooling/page-2.png)](examples/cooling/showcase.pptx) | [![Compare 6 and 8 L/min](examples/cooling/page-3.png)](examples/cooling/showcase.pptx) |
-| **13 · Repeat the measurements** | **15 · Calibrate and validate the model** |
-| [![Proposed repeat-test loop](examples/cooling/page-4.png)](examples/cooling/showcase.pptx) | [![Proposed model validation](examples/cooling/page-5.png)](examples/cooling/showcase.pptx) |
+| [![从试验设计到选择流量](examples/cooling/page-2.png)](examples/cooling/showcase.pptx) | [![比较 6 和 8 L/min 两档流量](examples/cooling/page-3.png)](examples/cooling/showcase.pptx) |
+| **13 · 如何复核温度余量** | **15 · 怎样用实测结果修正模型** |
+| [![重复试验方案](examples/cooling/page-4.png)](examples/cooling/showcase.pptx) | [![实验与模型双向验证](examples/cooling/page-5.png)](examples/cooling/showcase.pptx) |
 
-The five-slide Chinese deck presents simulated readings on pages 1–3 and proposes follow-up tests on pages 4–5. [Deck plan](examples/cooling/showcase.json) · [English plan](examples/cooling/english.json)
+前 3 页分析模拟读数，后 2 页给出待开展的验证方案。 [五页生成计划](examples/cooling/showcase.json) · [英文单页](examples/cooling/english.pptx)
 
-## From lab notes to a decision
+## 同一份实验记录，排版前后
 
-| Text-only slide · 中文 | Layout 03 · Two charts, one choice |
+| 原始文字稿 | 版式 03 · 两组证据支持一个选择 |
 |:---:|:---:|
-| [![Original notes](examples/cooling/before.png)](examples/cooling/before.pptx) | [![Temperature and power comparison](examples/cooling/page-1.png)](examples/cooling/showcase.pptx) |
+| [![文字版试验记录](examples/cooling/before.png)](examples/cooling/before.pptx) | [![温度和功率图表](examples/cooling/page-1.png)](examples/cooling/showcase.pptx) |
 
-The draft lists flow, temperature and power in separate sentences. Matching the readings takes work. The redesigned slide aligns the two charts by flow rate. The left chart shows which settings meet the temperature limit. The right chart compares their power draw. Both charts have editable, embedded workbooks.
+原稿把流量、温度和功率分别写在三行里。读者得自己把第几个数对上。改版后，两张图用相同的横轴，左侧筛温度，右侧比功率。标题直接给出选择。两张图都能在 PowerPoint 里编辑数据。
 
-## 15 research layouts
+## 15 套科研版式
 
-[![Contact sheet of all 15 layouts](academic-ppt-designer/assets/previews/overview.jpg)](academic-ppt-designer/references/layout-selection.md)
+[![15 套可编辑科研版式总览](academic-ppt-designer/assets/previews/overview.jpg)](academic-ppt-designer/references/layout-selection.md)
 
-| Question | Open a PPTX by layout number |
+| 要回答的问题 | 推荐版式 · 点击编号打开 PPTX |
 |---|---|
-| How do multiple inputs support a finding? | [01](academic-ppt-designer/assets/templates/layout-01.pptx) · [02](academic-ppt-designer/assets/templates/layout-02.pptx) · [03](academic-ppt-designer/assets/templates/layout-03.pptx) · [05](academic-ppt-designer/assets/templates/layout-05.pptx) · [08](academic-ppt-designer/assets/templates/layout-08.pptx) · [14](academic-ppt-designer/assets/templates/layout-14.pptx) |
-| Where do methods or groups differ? | [04](academic-ppt-designer/assets/templates/layout-04.pptx) · [07](academic-ppt-designer/assets/templates/layout-07.pptx) · [10](academic-ppt-designer/assets/templates/layout-10.pptx) · [15](academic-ppt-designer/assets/templates/layout-15.pptx) |
-| How do the stages fit together? | [06](academic-ppt-designer/assets/templates/layout-06.pptx) · [11](academic-ppt-designer/assets/templates/layout-11.pptx) · [12](academic-ppt-designer/assets/templates/layout-12.pptx) |
-| How do interactions and feedback work? | [09](academic-ppt-designer/assets/templates/layout-09.pptx) · [13](academic-ppt-designer/assets/templates/layout-13.pptx) |
+| 哪些证据共同支持一个结论？ | [01](academic-ppt-designer/assets/templates/layout-01.pptx) · [02](academic-ppt-designer/assets/templates/layout-02.pptx) · [03](academic-ppt-designer/assets/templates/layout-03.pptx) · [05](academic-ppt-designer/assets/templates/layout-05.pptx) · [08](academic-ppt-designer/assets/templates/layout-08.pptx) · [14](academic-ppt-designer/assets/templates/layout-14.pptx) |
+| 不同方法或对象的差异在哪里？ | [04](academic-ppt-designer/assets/templates/layout-04.pptx) · [07](academic-ppt-designer/assets/templates/layout-07.pptx) · [10](academic-ppt-designer/assets/templates/layout-10.pptx) · [15](academic-ppt-designer/assets/templates/layout-15.pptx) |
+| 研究步骤与阶段成果如何衔接？ | [06](academic-ppt-designer/assets/templates/layout-06.pptx) · [11](academic-ppt-designer/assets/templates/layout-11.pptx) · [12](academic-ppt-designer/assets/templates/layout-12.pptx) |
+| 因素如何关联，结果如何反馈？ | [09](academic-ppt-designer/assets/templates/layout-09.pptx) · [13](academic-ppt-designer/assets/templates/layout-13.pptx) |
 
-**Academic PPT Designer** is a Codex skill for turning papers, figures and existing slides into research presentations. Codex selects evidence and fills a slide plan. Python scripts turn the plan into an editable PPTX. You can also open the templates directly in PowerPoint. The skill instructions and detailed layout guides are in Chinese.
+## 安装到 Codex
 
-## Install in Codex
-
-Download and extract the repository ZIP or clone the repository. Run the commands below from the directory containing this README. Copy the subdirectory that contains `SKILL.md`.
+下载仓库 ZIP 并解压，或克隆仓库。以下命令都从含有本文件的项目根目录运行。复制的是包含 `SKILL.md` 的子目录。
 
 **Windows · PowerShell**
 
@@ -61,55 +63,55 @@ else
 fi
 ```
 
-These commands use the [Codex user skill directory](https://developers.openai.com/codex/skills/) and leave any existing installation intact. Restart Codex if the skill does not appear.
+以上命令使用 [Codex 用户级技能目录](https://developers.openai.com/codex/skills/)，检测到同名安装时会保留旧版。若技能列表未更新，重新启动 Codex。
 
-### Prepare the Python environment
+### 配置生成环境
 
-Use Python 3.12 and keep the same interpreter for dependency installation and script execution.
+建议使用 Python 3.12。先创建虚拟环境，再按操作系统激活。后续运行脚本时使用同一个解释器。
 
 ```sh
 python -m venv .venv
 ```
 
-In Windows PowerShell, run `.\.venv\Scripts\Activate.ps1`. In macOS or Linux, run `source .venv/bin/activate`. Use `python3` to create the environment if needed.
+Windows PowerShell 运行 `.\.venv\Scripts\Activate.ps1`。macOS 或 Linux 运行 `source .venv/bin/activate`。系统只有 `python3` 时，创建环境的命令用 `python3`。
 
 ```sh
 python -m pip install -r academic-ppt-designer/requirements.txt
 ```
 
-Writing a PPTX does not require Office. PNG previews require desktop PowerPoint on Windows or LibreOffice on PATH. Only PowerPoint supplies measured text bounds. Review the rendered pages for font substitution, cropping and legibility.
+生成 PPTX 无需安装 Office。导出图片需要 Windows 桌面版 PowerPoint，或可在命令行运行的 LibreOffice。PowerPoint 还能测量文字实际边界。其他环境会估算文字范围，需人工看图复核。
 
-## Example prompts
+## 给 Codex 的提示词
 
-> Use $academic-ppt-designer to suggest three single-slide layouts for my paper. Explain what each would emphasize. Show previews and wait for my choice.
+> 使用 $academic-ppt-designer，阅读我上传的论文。推荐三种适合一页汇报的构图，分别说明能突出什么。先给预览，等我选择。
 
-> Use $academic-ppt-designer to make two slides in English. Use layout 03 for the mechanism and 10 for the comparison. Keep original units and cite figure numbers in speaker notes.
+> 使用 $academic-ppt-designer 做两页中文 PPT。第一页用版式 03 解释研究机制，第二页用版式 10 比较结果。请用原文数据，在备注中注明图表编号。
 
-## Reproduce the example
+## 复现冷却水流量示例
 
-The commands below build a deck from a completed JSON plan. The command-line scripts expect structured input. Use new paths on subsequent runs to protect existing output.
+下面的命令从已填写的 JSON 计划生成五页演示。脚本不会自行解读论文。再次运行时请换用新的输出文件名和预览目录。
 
 ```sh
-python academic-ppt-designer/scripts/generate_pptx.py examples/cooling/english.json -o work/demo.pptx
+python academic-ppt-designer/scripts/generate_pptx.py examples/cooling/showcase.json -o work/demo.pptx
 python academic-ppt-designer/scripts/render_slides.py work/demo.pptx -o work/preview
 python academic-ppt-designer/scripts/check_layout.py work/demo.pptx --render work/preview
 ```
 
-To change the data, edit `charts` and revise the corresponding titles, conclusions and notes. Chart labels update with the values. Verify the narrative separately.
+要调整数据，修改计划里的 `charts`，同时更新相关标题、结论和备注。命令行会随数据更新图表标签，页面论点需要重新核对。
 
-- [Single-slide machining example](examples/single-slide/demo.pptx) · [JSON](examples/single-slide/plan.json)
-- [Skill instructions](academic-ppt-designer/SKILL.md) · [Script guide · 中文](academic-ppt-designer/references/automation.md) · [Layout catalog](academic-ppt-designer/assets/layout-catalog.json)
+- [单页加工参数案例](examples/single-slide/demo.pptx) · [JSON](examples/single-slide/plan.json)
+- [Skill 入口](academic-ppt-designer/SKILL.md) · [提图、排版与检查](academic-ppt-designer/references/automation.md) · [版式索引](academic-ppt-designer/assets/layout-catalog.json)
 
-## Customization and contributions
+## 自定义与贡献
 
-Use `design` in a slide plan to change the palette, title band or object positions. For new layouts, include a one-slide template, preview, layout guide and catalog entry. To report a layout issue, share a minimal reproducible plan, rendering environment and screenshot. Remove private data and obtain permission for any third-party material.
+调整配色、标题栏和图文位置时，先在页面计划里修改 `design`。新增版式时，请配套提交单页模板、预览图、版式说明和索引记录。报告排版问题时请附可公开的最小计划、渲染环境和截图。请勿提交未授权论文、原始访谈照片或私人文件路径。
 
 ```sh
 python -m unittest discover -s tests
 ```
 
-Set `APD_RENDER_TEST=1` to include the rendering test. Planned work includes testing additional rendering environments and adding public examples from more disciplines.
+设置环境变量 `APD_RENDER_TEST=1` 可加入原生渲染测试。下一步计划验证更多渲染环境，并补充跨学科的公开示例。
 
-## License
+## 许可
 
-The code, original PowerPoint templates and original examples are distributed under the [MIT License](LICENSE). Retain the copyright and permission notices. Papers, images, fonts and other third-party materials retain their own terms.
+本项目代码、自制 PowerPoint 模板和自制示例采用 [MIT 许可](LICENSE)。请保留版权和许可声明。用户导入的论文、图片、字体与其他第三方材料遵循各自的授权条件。
