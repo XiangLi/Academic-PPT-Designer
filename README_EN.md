@@ -1,26 +1,8 @@
-![Academic PPT Designer](docs/images/banner-en.png)
+[![Six research slides on tourism efficiency, rural development and logistics network design](docs/images/six-slide-overview.jpg)](docs/images/six-slide-overview.jpg?raw=true)
 
-**English** · [简体中文](README.md)　·　[Five-slide demo · 中文](examples/cooling/showcase.pptx)　·　[All layouts](academic-ppt-designer/assets/previews/overview.jpg)　·　[MIT](LICENSE)
+**English** · [简体中文](README.md)　·　[Full-size image](docs/images/six-slide-overview.jpg?raw=true)　·　[15 layouts](academic-ppt-designer/assets/previews/overview.jpg)　·　[Installation](#install-in-codex)　·　[MIT](LICENSE)
 
-[![Finding the lowest-power flow setting that keeps peak temperature under 70 °C](examples/cooling/english.png)](examples/cooling/english.pptx)
-
-**Which flow setting uses the least power?** In this simulation, three settings meet the 70 °C limit. At 6 L/min, the pump draws 22 W less than at 8 L/min. Select the slide to open the editable [English example](examples/cooling/english.pptx).
-
-| 06 · Screen the settings | 10 · Compare two operating points |
-|:---:|:---:|
-| [![Four steps from test conditions to operating point](examples/cooling/page-2.png)](examples/cooling/showcase.pptx) | [![Compare 6 and 8 L/min](examples/cooling/page-3.png)](examples/cooling/showcase.pptx) |
-| **13 · Repeat the measurements** | **15 · Calibrate and validate the model** |
-| [![Proposed repeat-test loop](examples/cooling/page-4.png)](examples/cooling/showcase.pptx) | [![Proposed model validation](examples/cooling/page-5.png)](examples/cooling/showcase.pptx) |
-
-The five-slide Chinese deck presents simulated readings on pages 1–3 and proposes follow-up tests on pages 4–5. [Deck plan](examples/cooling/showcase.json) · [English plan](examples/cooling/english.json)
-
-## From lab notes to a decision
-
-| Text-only slide · 中文 | Layout 03 · Two charts, one choice |
-|:---:|:---:|
-| [![Original notes](examples/cooling/before.png)](examples/cooling/before.pptx) | [![Temperature and power comparison](examples/cooling/page-1.png)](examples/cooling/showcase.pptx) |
-
-The draft lists flow, temperature and power in separate sentences. Matching the readings takes work. The redesigned slide aligns the two charts by flow rate. The left chart shows which settings meet the temperature limit. The right chart compares their power draw. Both charts have editable, embedded workbooks.
+**Academic PPT Designer** is a Codex skill for turning papers, figures and existing slides into research presentations. Codex selects evidence and fills a slide plan. Python scripts turn the plan into an editable PPTX. You can also open the templates directly in PowerPoint. The skill instructions and detailed layout guides are in Chinese.
 
 ## 15 research layouts
 
@@ -32,8 +14,6 @@ The draft lists flow, temperature and power in separate sentences. Matching the 
 | Where do methods or groups differ? | [04](academic-ppt-designer/assets/templates/layout-04.pptx) · [07](academic-ppt-designer/assets/templates/layout-07.pptx) · [10](academic-ppt-designer/assets/templates/layout-10.pptx) · [15](academic-ppt-designer/assets/templates/layout-15.pptx) |
 | How do the stages fit together? | [06](academic-ppt-designer/assets/templates/layout-06.pptx) · [11](academic-ppt-designer/assets/templates/layout-11.pptx) · [12](academic-ppt-designer/assets/templates/layout-12.pptx) |
 | How do interactions and feedback work? | [09](academic-ppt-designer/assets/templates/layout-09.pptx) · [13](academic-ppt-designer/assets/templates/layout-13.pptx) |
-
-**Academic PPT Designer** is a Codex skill for turning papers, figures and existing slides into research presentations. Codex selects evidence and fills a slide plan. Python scripts turn the plan into an editable PPTX. You can also open the templates directly in PowerPoint. The skill instructions and detailed layout guides are in Chinese.
 
 ## Install in Codex
 
@@ -85,19 +65,16 @@ Writing a PPTX does not require Office. PNG previews require desktop PowerPoint 
 
 > Use $academic-ppt-designer to make two slides in English. Use layout 03 for the mechanism and 10 for the comparison. Keep original units and cite figure numbers in speaker notes.
 
-## Reproduce the example
+## Generate a machining comparison slide
 
-The commands below build a deck from a completed JSON plan. The command-line scripts expect structured input. Use new paths on subsequent runs to protect existing output.
+This example uses [simulated data](examples/single-slide/plan.json) to compare machining time and surface roughness at different feed rates. [Open the editable slide](examples/single-slide/demo.pptx) · [Preview](examples/single-slide/preview.png)
 
 ```sh
-python academic-ppt-designer/scripts/generate_pptx.py examples/cooling/english.json -o work/demo.pptx
+python academic-ppt-designer/scripts/generate_pptx.py examples/single-slide/plan.json -o work/demo.pptx
 python academic-ppt-designer/scripts/render_slides.py work/demo.pptx -o work/preview
 python academic-ppt-designer/scripts/check_layout.py work/demo.pptx --render work/preview
 ```
 
-To change the data, edit `charts` and revise the corresponding titles, conclusions and notes. Chart labels update with the values. Verify the narrative separately.
-
-- [Single-slide machining example](examples/single-slide/demo.pptx) · [JSON](examples/single-slide/plan.json)
 - [Skill instructions](academic-ppt-designer/SKILL.md) · [Script guide · 中文](academic-ppt-designer/references/automation.md) · [Layout catalog](academic-ppt-designer/assets/layout-catalog.json)
 
 ## Customization and contributions

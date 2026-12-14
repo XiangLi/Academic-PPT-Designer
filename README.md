@@ -4,28 +4,6 @@
 
 **Academic PPT Designer** 是一个 Codex Skill。它引导 Codex 从论文、图表或已有演示中提炼问题、核对依据、选择版式并填写页面计划。配套脚本把计划生成可编辑 PPTX。你也可以只下载上面的模板，直接在 PowerPoint 中修改。
 
-## 五页示例 · 如何选择冷却水流量？
-
-[![哪一档冷却水流量既能控制温度又能降低泵功率？](examples/cooling/page-1.png)](examples/cooling/showcase.pptx)
-
-**五档流量，哪一档更省电？** 在这组模拟数据中，三档流量满足 70 °C 的温度上限。6 L/min 时水泵功率最低，比 8 L/min 低 22 W。[下载可编辑的五页 PowerPoint](examples/cooling/showcase.pptx)。
-
-| 06 · 如何筛选工况 | 10 · 多降 4 °C 要付出多少功率 |
-|:---:|:---:|
-| [![从试验设计到选择流量](examples/cooling/page-2.png)](examples/cooling/showcase.pptx) | [![比较 6 和 8 L/min 两档流量](examples/cooling/page-3.png)](examples/cooling/showcase.pptx) |
-| **13 · 如何复核温度余量** | **15 · 怎样用实测结果修正模型** |
-| [![重复试验方案](examples/cooling/page-4.png)](examples/cooling/showcase.pptx) | [![实验与模型双向验证](examples/cooling/page-5.png)](examples/cooling/showcase.pptx) |
-
-前 3 页分析模拟读数，后 2 页给出待开展的验证方案。 [五页生成计划](examples/cooling/showcase.json) · [英文单页](examples/cooling/english.pptx)
-
-## 同一份实验记录，排版前后
-
-| 原始文字稿 | 版式 03 · 两组证据支持一个选择 |
-|:---:|:---:|
-| [![文字版试验记录](examples/cooling/before.png)](examples/cooling/before.pptx) | [![温度和功率图表](examples/cooling/page-1.png)](examples/cooling/showcase.pptx) |
-
-原稿把流量、温度和功率分别写在三行里。读者得自己把第几个数对上。改版后，两张图用相同的横轴，左侧筛温度，右侧比功率。标题直接给出选择。两张图都能在 PowerPoint 里编辑数据。
-
 ## 15 套科研版式
 
 [![15 套可编辑科研版式总览](academic-ppt-designer/assets/previews/overview.jpg)](academic-ppt-designer/references/layout-selection.md)
@@ -87,19 +65,16 @@ python -m pip install -r academic-ppt-designer/requirements.txt
 
 > 使用 $academic-ppt-designer 做两页中文 PPT。第一页用版式 03 解释研究机制，第二页用版式 10 比较结果。请用原文数据，在备注中注明图表编号。
 
-## 复现冷却水流量示例
+## 生成一页加工参数对比图
 
-下面的命令从已填写的 JSON 计划生成五页演示。脚本不会自行解读论文。再次运行时请换用新的输出文件名和预览目录。
+下面的命令用[模拟加工数据](examples/single-slide/plan.json)生成一页 PPT，比较不同进给速度下的单件加工时间和表面粗糙度。[查看成品](examples/single-slide/demo.pptx) · [预览图片](examples/single-slide/preview.png)
 
 ```sh
-python academic-ppt-designer/scripts/generate_pptx.py examples/cooling/showcase.json -o work/demo.pptx
+python academic-ppt-designer/scripts/generate_pptx.py examples/single-slide/plan.json -o work/demo.pptx
 python academic-ppt-designer/scripts/render_slides.py work/demo.pptx -o work/preview
 python academic-ppt-designer/scripts/check_layout.py work/demo.pptx --render work/preview
 ```
 
-要调整数据，修改计划里的 `charts`，同时更新相关标题、结论和备注。命令行会随数据更新图表标签，页面论点需要重新核对。
-
-- [单页加工参数案例](examples/single-slide/demo.pptx) · [JSON](examples/single-slide/plan.json)
 - [Skill 入口](academic-ppt-designer/SKILL.md) · [提图、排版与检查](academic-ppt-designer/references/automation.md) · [版式索引](academic-ppt-designer/assets/layout-catalog.json)
 
 ## 自定义与贡献
