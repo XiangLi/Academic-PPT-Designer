@@ -1,7 +1,7 @@
 interface:
-  display_name: "Academic PPT Designer · 科研学术排版"
+  display_name: "leelee-PPTDesigner · 科研学术排版"
   short_description: "从论文、图表或已有幻灯片提炼研究逻辑，匹配 15 套可编辑科研版式"
-  default_prompt: "使用 $academic-ppt-designer 根据我的论文制作一页可编辑的科研汇报 PPT，并核对图表与结论。"
+  default_prompt: "使用 $leelee-pptdesigner 根据我的论文制作一页可编辑的科研汇报 PPT，并核对图表与结论。"
   icon_small: "./assets/logo.svg"
   icon_large: "./assets/logo.png"
   brand_color: "#125ED5"

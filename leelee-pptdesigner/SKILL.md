@@ -1,10 +1,10 @@
 ---
-name: academic-ppt-designer
+name: leelee-pptdesigner
 license: MIT
 description: "Create or redesign editable academic PowerPoint slides from research papers, figures, text, screenshots or existing decks. Use for 科研架构图、论文一页汇报、基金申请、组会或答辩 PPT 排版，支持按编号选用 15 套版式、比较版式及按需撰写配套讲稿。"
 ---
 
-# Academic PPT Designer
+# leelee-PPTDesigner
 
 让读者从页面上看出研究要回答的问题、证据之间的关系和结论适用的条件。模板库含 15 套独立的可编辑科研版式。下列路径相对本文件。
 

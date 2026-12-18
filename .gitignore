@@ -3,7 +3,7 @@ __pycache__/
 .venv/
 ~$*
 /work/
-/academic-ppt-designer/work/
+/leelee-pptdesigner/work/
 .pytest_cache/
 .DS_Store
 Thumbs.db

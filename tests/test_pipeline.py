@@ -12,7 +12,7 @@ from docx import Document
 from pptx import Presentation
 
 REPO = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(REPO / "academic-ppt-designer/scripts"))
+sys.path.insert(0, str(REPO / "leelee-pptdesigner/scripts"))
 
 from inspect_template import ROOT, describe, layout, read_json, skeleton, walk, write_json
 from extract_figures import extract

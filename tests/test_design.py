@@ -10,7 +10,7 @@ from PIL import Image
 from pptx import Presentation
 
 REPO = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(REPO / "academic-ppt-designer/scripts"))
+sys.path.insert(0, str(REPO / "leelee-pptdesigner/scripts"))
 from inspect_template import read_json, write_json, walk
 from generate_pptx import generate
 from check_layout import check
