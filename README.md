@@ -2,11 +2,11 @@
 
 **简体中文** · [English](README_EN.md)　｜　[选版式](#15-套科研版式) · [安装](#安装到-codex) · [复制提示词](#可直接使用的提示词) · [运行示例](#用一页实验数据跑通流程) · [常见问题](#常见问题)
 
-## 科研学术 PPT 智能排版助手：lee-PPTDesigner
+## 科研学术 PPT 智能排版助手：leelee-PPTDesigner
 
-**lee-PPTDesigner** 是一个面向科研/课程作业/学科竞赛的 Codex / Claudecode / Antigravity / Workbuddy的 PPT Skill。给它工作论文或报告的pdf、word、实验图表、调研记录或已有幻灯片，再告诉它听众（评审/课程老师等）和页数。它会先找出这一页最值得讲的结论，再决定哪些证据应当并排比较、哪些步骤需要按顺序展开、哪些细节适合留到演讲者备注。
+**leelee-PPTDesigner** 是一个面向科研/课程作业/学科竞赛的 Codex / Claudecode / Antigravity / Workbuddy的 PPT Skill。给它工作论文或报告的pdf、word、实验图表、调研记录或已有幻灯片，再告诉它听众（评审/课程老师等）和页数。它会先找出这一页最值得讲的结论，再决定哪些证据应当并排比较、哪些步骤需要按顺序展开、哪些细节适合留到演讲者备注。
 
-**lee-PPTDesigner** 面对不同学科，经管实证，计算科学，理工医学，人文社科均有对应的style：
+**leelee-PPTDesigner** 面对不同学科，经管实证，计算科学，理工医学，人文社科均有对应的style：
 
 [![六页科研 PPT 总览。三组案例分别呈现旅游业效率分析、乡村旅游调研和物流运力优化](docs/images/six-slide-overview.jpg)](docs/images/six-slide-overview.jpg?raw=true)
 
