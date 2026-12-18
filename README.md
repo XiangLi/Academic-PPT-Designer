@@ -1,4 +1,4 @@
-![Academic PPT Designer｜从论文到可编辑的科研汇报 · 15 套科研版式](docs/images/banner-zh.png)
+![Academic PPT Designer｜从论文到可编辑的科研汇报 · 15 套科研版式](docs/images/科研汇报智能设计横幅.png)
 
 **简体中文** · [English](README_EN.md)　｜　[选版式](#15-套科研版式) · [安装](#安装到-codex) · [复制提示词](#可直接使用的提示词) · [运行示例](#用一页实验数据跑通流程) · [常见问题](#常见问题)
 
